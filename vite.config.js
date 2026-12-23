@@ -16,7 +16,7 @@ function seoTags() {
         jobTitle: profile.title,
         email: `mailto:${profile.email}`,
         alumniOf: education[0]?.institution,
-        sameAs: Object.values(social).filter(Boolean),
+        sameAs: [social.github, social.linkedin].filter(Boolean),
       }
       return [
         { tag: 'title', children: seo.title, injectTo: 'head' },

@@ -17,7 +17,7 @@ export default function Contact() {
           <Link href={`mailto:${profile.email}`} sx={{ display: 'inline-block', mb: 3, overflowWrap: 'anywhere' }}>{profile.email}</Link>
           <Typography variant="h4" component="h3">Location</Typography>
           <Typography sx={{ mb: 3 }}>{profile.location}</Typography>
-          <SocialLinks />
+          <SocialLinks showWhatsApp />
         </Box>
         <Card>
           <CardContent sx={{ p: { xs: 2.5, sm: 4 } }}>

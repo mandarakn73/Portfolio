@@ -16,6 +16,7 @@ export const profile = {
 }
 
 export const social = {
+  whatsapp: '918217538807',
   github: 'https://github.com/mandarakn73',
   linkedin: 'https://www.linkedin.com/in/mandara-k-n-062932300/',
 }
